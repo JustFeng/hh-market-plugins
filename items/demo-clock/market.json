@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "slug": "demo-clock",
+  "version": "1.2.3",
+  "kind": "plugin",
+  "author": "Community",
+  "copy": {
+    "en": {
+      "title": "Runtime clock",
+      "summary": "Read the current time from your Runtime and display it in UTC."
+    },
+    "zh-CN": {
+      "title": "运行时时钟",
+      "summary": "从运行服务读取当前时间，以协调世界时显示。"
+    }
+  },
+  "tags": [
+    "utility"
+  ],
+  "target": {
+    "lock": "release.lock.json"
+  }
+}

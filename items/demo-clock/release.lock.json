@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "codeRepo": "plugins",
+  "codeCommit": "575a9f8823494c8e066f95e36bda17f37863927a",
+  "tag": "v1.2.3",
+  "name": "@justfeng/hh-demo-clock",
+  "version": "1.2.3",
+  "pluginId": "demo-clock",
+  "distTag": "latest",
+  "integrity": "sha512-eoZnL8XXIrHNRYLQxFlviasx6rKDjO1eD4138nJUC0lFlZxemD5vUl3GqOJXvzM77f41CS7O3HWb8xjGBQq5CQ=="
+}
