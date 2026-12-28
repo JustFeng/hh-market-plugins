@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "demo-clock",
+      "updatedAt": "2026-12-26T16:48:07.000Z",
+      "files": [
+        {
+          "path": "items/demo-clock/market.json",
+          "size": 486,
+          "sha256": "b1e344a62db826555451fb48025dc8ff67ec7508670163c0ccaa93046c618c63"
+        },
+        {
+          "path": "items/demo-clock/release.lock.json",
+          "size": 353,
+          "sha256": "83f10cb1c2e249346c70decf50c33b61ee6d42e583b2566c8f61a29100da613c"
+        },
+        {
+          "path": "packages/demo-clock/dist/index.js",
+          "size": 681,
+          "sha256": "9375c64fc22f8cfc4e407e96568189ad62a36aa7cae89e879a304c68920b608c"
+        },
+        {
+          "path": "packages/demo-clock/package.json",
+          "size": 1010,
+          "sha256": "d80caf9200fd1cdd7d7c193a15277df5ce34d24efa5ac31dd7b3854bb104e894"
+        },
+        {
+          "path": "packages/demo-clock/ui/index.js",
+          "size": 1972,
+          "sha256": "0c462efbe238be2dd71518a75a48061a7883e39744cb49f3724d240189c2ea2f"
+        },
+        {
+          "path": "releases/justfeng-hh-demo-clock-1.2.3.tgz",
+          "size": 1778,
+          "sha256": "715bd406f3bed9e1f5eff0fe5e6c09d7c3a23e1f648bca545fa8d43d2b0216b4"
+        }
+      ]
+    }
+  ]
+}
